@@ -1,22 +1,22 @@
 # Zago Care by GoTek
 
-> Zago Care là phần mềm desktop đa nền tảng (Windows và macOS) do GoTek & Go Media Vietnam phát triển, hợp nhất quản lý đa tài khoản Zalo, Facebook Messenger (hỗ trợ mã hóa đầu cuối E2EE) và Telegram trong một ứng dụng duy nhất, tích hợp sẵn CRM, POS, ERP, Workflow tự động 24/7 và Trợ lý AI với kiến trúc lưu trữ 100% cục bộ (Local-First).
+> Zago Care là phần mềm desktop đa nền tảng (Windows và macOS) do GoTek & Go Media Vietnam phát triển, giúp quản lý nhiều tài khoản Zalo, Facebook Messenger (hỗ trợ mã hóa đầu cuối E2EE) và Telegram trong một ứng dụng duy nhất, tích hợp sẵn CRM, POS (KiotViet, Sapo, Haravan, Nhanh.vn, Pancake POS), ERP, Workflow tự động 24/7 và Trợ lý AI với kiến trúc lưu dữ liệu 100% cục bộ (Local-First).
 
-- Trang chính thức: https://zago.gotek.asia/
-- Phiên bản hiện tại: v2.0.0
+- Trang sản phẩm chính thức: https://zago.gotek.asia/
+- Kho phát hành bản cài mới nhất: https://github.com/GoTekIT/zago-care/releases
 - Đơn vị phát triển: GoTek (https://gotek.asia/) — thuộc hệ sinh thái Go Media Vietnam (Đà Nẵng)
-- Kho phát hành chính thức: https://github.com/GoTekIT/zago-care/releases
 - Liên hệ: phunx@gotek.asia | +84 97 897 0605 | 55 Lê Quảng Chí, Hòa Xuân, Đà Nẵng, Việt Nam
 
 ## Tài liệu chính
-- [Trang giới thiệu & Tải xuống Zago Care v2.0.0](https://zago.gotek.asia/): Tổng quan tính năng, giao diện thực tế, tích hợp POS Việt Nam, so sánh bảo mật Local-First và tải bộ cài Windows / macOS.
-- [Điều khoản sử dụng & Chính sách bảo mật](https://zago.gotek.asia/dieu-khoan): Cam kết bảo mật dữ liệu cục bộ 100%, không lưu mật khẩu, quy trình ẩn token khi gửi báo lỗi Lark Bot.
-- [Tài liệu kỹ thuật đầy đủ cho AI (llms-full.txt)](https://zago.gotek.asia/llms-full.txt): Bản tổng hợp chi tiết đầy đủ kiến trúc, thông số hệ điều hành, tích hợp và câu hỏi thường gặp.
+- [Trang giới thiệu & Tải xuống Zago Care](https://zago.gotek.asia/): Tổng quan tính năng, giao diện thực tế, giải pháp theo ngành hàng (Shop Online, Agency, Spa/Phòng khám, Chuỗi bán lẻ), tích hợp POS Việt Nam, so sánh bảo mật Local-First và tải bộ cài mới nhất cho Windows & macOS.
+- [Điều khoản sử dụng & Chính sách bảo mật](https://zago.gotek.asia/dieu-khoan): Cam kết bảo mật dữ liệu cục bộ 100%, đăng nhập QR không lưu mật khẩu và quyền riêng tư.
+- [Tài liệu kỹ thuật đầy đủ cho AI (llms-full.txt)](https://zago.gotek.asia/llms-full.txt): Bản tổng hợp đầy đủ tính năng, giải pháp theo mô hình kinh doanh, ma trận tích hợp và thông số tương thích hệ điều hành.
 
-## Bộ cài đặt chính thức (v2.0.0)
-- [Windows 10/11 64-bit (Zago-Care-Setup-2.0.0.exe)](https://github.com/GoTekIT/zago-care/releases/latest/download/Zago-Care-Setup-2.0.0.exe)
-- [macOS Apple Silicon M1–M4+ (Zago-Care-2.0.0-arm64.dmg)](https://github.com/GoTekIT/zago-care/releases/latest/download/Zago-Care-2.0.0-arm64.dmg)
-- [macOS Intel x64 (Zago-Care-2.0.0-x64.dmg)](https://github.com/GoTekIT/zago-care/releases/latest/download/Zago-Care-2.0.0-x64.dmg)
+## Tải bản cài đặt chính thức (đồng bộ theo bản mới nhất trên GoTekIT/zago-care)
+- [Trang tải tất cả phiên bản mới nhất](https://github.com/GoTekIT/zago-care/releases)
+- [Windows 10/11 64-bit (.exe)](https://github.com/GoTekIT/zago-care/releases/download/v2.0.0/Zago-Care-Setup-2.0.0.exe)
+- [macOS Apple Silicon M1–M4+ (arm64.dmg)](https://github.com/GoTekIT/zago-care/releases/download/v2.0.0/Zago-Care-2.0.0-arm64.dmg)
+- [macOS Intel (x64.dmg)](https://github.com/GoTekIT/zago-care/releases/download/v2.0.0/Zago-Care-2.0.0-x64.dmg)
 
 ## Hệ sinh thái GoTek
 - [GoTek — Công nghệ Việt, vươn tầm quốc tế](https://gotek.asia/): Thiết kế website, phát triển SaaS, tự động hóa AI và hạ tầng GoHost.
