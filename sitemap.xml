@@ -33,16 +33,20 @@
       <image:title>Tích hợp KiotViet, Haravan, Sapo, Nhanh.vn, Pancake POS, Casso và SePay trên Zago Care</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://zago.gotek.asia/assets/img/illus-omnichannel.webp</image:loc>
-      <image:title>Kiến trúc hợp nhất đa kênh Zalo, Messenger E2EE và Telegram của Zago Care</image:title>
+      <image:loc>https://zago.gotek.asia/assets/img/detail-workflow.webp</image:loc>
+      <image:title>Trình kéo thả sơ đồ Workflow tự động và AI phân loại ý định trên Zago Care</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://zago.gotek.asia/assets/img/illus-workflow-loop.webp</image:loc>
-      <image:title>Chu trình tự động hóa bán hàng và chăm sóc khách hàng 24/7 trên Zago Care</image:title>
+      <image:loc>https://zago.gotek.asia/assets/img/campaign.webp</image:loc>
+      <image:title>Quản lý chiến dịch chăm sóc khách hàng và hàng đợi gửi tin an toàn trên Zago Care</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://zago.gotek.asia/assets/img/illus-security-vault.webp</image:loc>
-      <image:title>Kiến trúc bảo mật dữ liệu cục bộ Local-First và mã hóa AES của Zago Care</image:title>
+      <image:loc>https://zago.gotek.asia/assets/img/employees.webp</image:loc>
+      <image:title>Quản lý nhân viên và phân quyền Workspace trên Zago Care</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://zago.gotek.asia/assets/img/cloud.webp</image:loc>
+      <image:title>Lưu trữ cục bộ Local-First và sao lưu riêng tư lên Google Drive hoặc Cloudflare R2 trên Zago Care</image:title>
     </image:image>
   </url>
   <url>

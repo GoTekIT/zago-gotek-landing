@@ -44,6 +44,12 @@
   }
 
   /* 2. Reusable Accessible ARIA Tablists (Product Tour + Industry Solutions) */
+  const industryImg = document.getElementById('industry-preview-img');
+  const industryTitle = document.getElementById('industry-preview-title');
+  const industryBadge = document.getElementById('industry-preview-badge');
+  const industryCaption = document.getElementById('industry-preview-caption');
+  const industryZoom = document.getElementById('industry-preview-zoom');
+
   document.querySelectorAll('[role="tablist"]').forEach((tabList) => {
     const tabs = Array.from(tabList.querySelectorAll('[role="tab"]'));
     const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
@@ -57,8 +63,26 @@
           panels[i].hidden = !selected;
         }
       });
-      if (focusTab && tabs[index]) {
-        tabs[index].focus();
+
+      const activeTab = tabs[index];
+      if (activeTab && activeTab.hasAttribute('data-preview-src') && industryImg) {
+        const src = activeTab.getAttribute('data-preview-src') || '';
+        const title = activeTab.getAttribute('data-preview-title') || '';
+        const badge = activeTab.getAttribute('data-preview-badge') || '';
+        const caption = activeTab.getAttribute('data-preview-caption') || '';
+        industryImg.src = src;
+        industryImg.alt = caption || title;
+        if (industryTitle) industryTitle.textContent = title;
+        if (industryBadge) industryBadge.textContent = badge;
+        if (industryCaption) industryCaption.textContent = caption;
+        if (industryZoom) {
+          industryZoom.setAttribute('data-zoom-src', src);
+          industryZoom.setAttribute('data-zoom-caption', title);
+        }
+      }
+
+      if (focusTab && activeTab) {
+        activeTab.focus();
       }
     };
 

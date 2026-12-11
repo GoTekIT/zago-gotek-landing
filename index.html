@@ -61,7 +61,7 @@
   <link rel="preload" href="/assets/fonts/be-vietnam-pro-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/img/dashboard.webp" as="image" type="image/webp" fetchpriority="high">
 
-  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261211-4">
 
   <!-- Structured Data: Full SEO & GEO Knowledge Graph (@graph) -->
   <script type="application/ld+json">
@@ -121,7 +121,7 @@
         },
         "inLanguage": "vi-VN",
         "datePublished": "2026-12-11T09:00:00+07:00",
-        "dateModified": "2026-12-11T10:55:00+07:00",
+        "dateModified": "2026-12-11T11:20:00+07:00",
         "primaryImageOfPage": {
           "@type": "ImageObject",
           "url": "https://zago.gotek.asia/assets/img/og-zago-gotek.jpg",
@@ -159,7 +159,7 @@
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "CRM, Omnichannel Messaging, Workflow Automation, AI Customer Support",
         "operatingSystem": "Windows 10 (64-bit), Windows 11 (64-bit), macOS 12+ (Apple Silicon M1/M2/M3/M4 & Intel x64)",
-        "softwareVersion": "2.0.0",
+        "softwareVersion": "2.0.1",
         "fileSize": "170MB",
         "memoryRequirements": "4GB RAM minimum (8GB recommended)",
         "storageRequirements": "500MB free disk space",
@@ -182,8 +182,12 @@
           "https://zago.gotek.asia/assets/img/dashboard.webp",
           "https://zago.gotek.asia/assets/img/chat.webp",
           "https://zago.gotek.asia/assets/img/crm.webp",
+          "https://zago.gotek.asia/assets/img/detail-workflow.webp",
           "https://zago.gotek.asia/assets/img/workflow-ai.webp",
           "https://zago.gotek.asia/assets/img/pos.webp",
+          "https://zago.gotek.asia/assets/img/campaign.webp",
+          "https://zago.gotek.asia/assets/img/employees.webp",
+          "https://zago.gotek.asia/assets/img/cloud.webp",
           "https://zago.gotek.asia/assets/img/report.webp"
         ],
         "featureList": [
@@ -362,7 +366,7 @@
       <div class="header-actions">
         <a class="btn btn-primary btn-header" href="#tai-ve">
           <span>Tải Zago Care</span>
-          <span class="tabular" data-app-version>v2.0.0</span>
+          <span class="tabular" data-app-version>v2.0.1</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7M7 7h10v10"/>
           </svg>
@@ -386,7 +390,7 @@
         <li><a class="mobile-link" href="#faq">Câu hỏi thường gặp</a></li>
         <li><a class="mobile-link" href="https://gotek.asia/" target="_blank" rel="noopener">Về hệ sinh thái GoTek ↗</a></li>
       </ul>
-      <a class="btn btn-primary" style="width:100%" href="#tai-ve">Tải Zago Care <span class="tabular" data-app-version>v2.0.0</span></a>
+      <a class="btn btn-primary" style="width:100%" href="#tai-ve">Tải Zago Care <span class="tabular" data-app-version>v2.0.1</span></a>
     </div>
   </header>
 
@@ -436,7 +440,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/>
               </svg>
-              <span>Tự động cập nhật <strong class="tabular" data-app-version>v2.0.0</strong></span>
+              <span>Tự động cập nhật <strong class="tabular" data-app-version>v2.0.1</strong></span>
             </li>
           </ul>
         </div>
@@ -452,7 +456,7 @@
                 <img src="/assets/img/zago-icon-192.png" alt="" width="16" height="16">
                 <span>Zago Care — Bảng điều khiển đa tài khoản</span>
               </div>
-              <span class="window-badge tabular" data-app-version>v2.0.0</span>
+              <span class="window-badge tabular" data-app-version>v2.0.1</span>
             </div>
             <div class="app-window-media">
               <img
@@ -605,7 +609,7 @@
           </div>
         </div>
 
-        <!-- Panel 3: Workflow AI -->
+        <!-- Panel 3: Visual Workflow Builder -->
         <div class="tour-panel" id="panel-workflow" role="tabpanel" aria-labelledby="tab-workflow" hidden>
           <div class="tour-stage">
             <div class="app-window">
@@ -613,20 +617,20 @@
                 <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
                 <div class="window-title">
                   <img src="/assets/img/zago-icon-192.png" alt="" width="16" height="16">
-                  <span>Zago Care — Trợ lý AI thiết kế Workflow</span>
+                  <span>Zago Care — Trình kéo thả Workflow &amp; Phân loại AI</span>
                 </div>
-                <span class="window-badge">AI Automation</span>
+                <span class="window-badge">Workflow Engine</span>
               </div>
               <div class="app-window-media">
-                <img src="/assets/img/workflow-ai.webp" alt="Trợ lý AI tạo kịch bản chatbot và workflow tự động chăm sóc khách hàng Zalo 24/7 trên Zago Care" width="1440" height="864" loading="lazy" decoding="async">
-                <button class="zoom-trigger" type="button" data-zoom-src="/assets/img/workflow-ai.webp" data-zoom-caption="Trợ lý AI thiết kế Workflow tự động — Dựng kịch bản chăm sóc khách hàng 24/7 bằng tiếng Việt" aria-label="Phóng to ảnh Trợ lý AI Workflow">
+                <img src="/assets/img/detail-workflow.webp" alt="Trình kéo thả sơ đồ Workflow tự động Trigger, Logic, AI phân loại ý định và gửi bảng giá trên Zago Care" width="1440" height="864" loading="lazy" decoding="async">
+                <button class="zoom-trigger" type="button" data-zoom-src="/assets/img/detail-workflow.webp" data-zoom-caption="Trình thiết kế Workflow trực quan — Kéo thả Trigger, lọc tin quảng cáo, AI phân loại ý định &amp; hành động 24/7" aria-label="Phóng to ảnh Trình kéo thả Workflow">
                   <span class="zoom-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg><span>Phóng to</span></span>
                 </button>
               </div>
             </div>
             <div class="tour-info">
-              <h3>Mô tả kịch bản bằng tiếng Việt, AI tự dựng sơ đồ Workflow chạy nền 24/7.</h3>
-              <p>Không cần viết mã phức tạp: chỉ cần nhập yêu cầu bằng ngôn ngữ tự nhiên, Trợ lý AI đề xuất cấu trúc node hợp lệ để bạn kiểm tra trước khi áp dụng.</p>
+              <h3>Kéo thả kịch bản trực quan kết hợp AI phân loại ý định chạy nền 24/7.</h3>
+              <p>Xây dựng quy trình tự động hoàn chỉnh từ 10+ sự kiện kích hoạt (tin nhắn mới, kết bạn, thanh toán VietQR, lịch hẹn) đến 20+ hành động và mô phỏng chạy thử ngay trong app.</p>
               <ul class="check-list">
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
@@ -638,7 +642,7 @@
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                  <span>Tự động follow-up khách im lặng, nhắc lịch hẹn theo cron và gửi cảnh báo nhân viên trực qua Telegram.</span>
+                  <span>Tích hợp trực tiếp OpenAI GPT, Anthropic Claude, lọc tin quảng cáo và rẽ nhánh hỏi giá / đặt hàng / khiếu nại.</span>
                 </li>
               </ul>
             </div>
@@ -739,14 +743,14 @@
           </p>
         </div>
 
-        <!-- Highlight Pair (Visual 3D Glass Card + Dark Enterprise Support Card) -->
+        <!-- Highlight Pair (Real Zago AI Workflow Builder + Dark Enterprise Support Card) -->
         <div class="highlight-pair">
           <article class="feature-panel">
             <div class="feature-panel-visual">
               <div>
-                <h3>Hợp nhất đa kênh &amp; AI Handoff theo quy trình nhân sự thực tế</h3>
+                <h3>Trợ lý AI tạo kịch bản bằng tiếng Việt &amp; Bàn giao nhân viên</h3>
                 <p>
-                  Quản lý song song hàng loạt tài khoản Zalo (cá nhân &amp; Business), Facebook Messenger (bao gồm hội thoại mã hóa đầu cuối E2EE) và Telegram trong cùng một không gian làm việc. Hệ thống tự nhận diện nhãn <code>khong can AI</code> và lịch sử tương tác nhân viên để chuyển giao mượt mà giữa AI và tư vấn viên.
+                  Mô tả quy trình chăm sóc khách hàng bằng tiếng Việt để Trợ lý AI tự đề xuất sơ đồ node hợp lệ và xem trước trực quan ngay trên Zago Care. Kết hợp nhãn <code>khong can AI</code> giúp chuyển giao mượt mà giữa AI và tư vấn viên.
                 </p>
                 <ul class="feature-tags" aria-label="Từ khóa công nghệ đa kênh">
                   <li>Zalo &amp; Business</li>
@@ -755,15 +759,28 @@
                   <li>AI Handoff 15 phút</li>
                 </ul>
               </div>
-              <div class="illus-frame">
-                <img
-                  src="/assets/img/illus-omnichannel.webp"
-                  alt="Minh họa 3D kính mờ kiến trúc hợp nhất 3 kênh Zalo, Messenger và Telegram về trung tâm xử lý Zago Care"
-                  width="1200"
-                  height="675"
-                  loading="lazy"
-                  decoding="async"
-                >
+              <div class="app-window">
+                <div class="app-window-bar">
+                  <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="window-title">
+                    <img src="/assets/img/zago-icon-192.png" alt="" width="16" height="16">
+                    <span>Trợ lý AI thiết kế Workflow</span>
+                  </div>
+                  <span class="window-badge">AI Builder</span>
+                </div>
+                <div class="app-window-media">
+                  <img
+                    src="/assets/img/workflow-ai.webp"
+                    alt="Giao diện Trợ lý AI tạo kịch bản workflow tự động bằng tiếng Việt trên Zago Care"
+                    width="1440"
+                    height="864"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <button class="zoom-trigger" type="button" data-zoom-src="/assets/img/workflow-ai.webp" data-zoom-caption="Trợ lý AI thiết kế Workflow — Nhập yêu cầu tiếng Việt, tự sinh node và kiểm tra trước khi áp dụng" aria-label="Phóng to ảnh Trợ lý AI thiết kế Workflow">
+                    <span class="zoom-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg><span>Phóng to</span></span>
+                  </button>
+                </div>
               </div>
             </div>
           </article>
@@ -850,26 +867,97 @@
 
         <div class="solutions-shell">
           <div class="solutions-visual-card">
-            <img
-              src="/assets/img/illus-workflow-loop.webp"
-              alt="Minh họa 3D kính mờ quy trình tự động hóa khép kín từ tiếp nhận hội thoại đến chốt đơn và tái chăm sóc trên Zago Care"
-              width="1200"
-              height="675"
-              loading="lazy"
-              decoding="async"
-            >
+            <div class="app-window">
+              <div class="app-window-bar">
+                <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="window-title">
+                  <img src="/assets/img/zago-icon-192.png" alt="" width="16" height="16">
+                  <span id="industry-preview-title">Zago Care — Tích hợp POS, Thanh toán &amp; Vận đơn</span>
+                </div>
+                <span class="window-badge" id="industry-preview-badge">Shop Online</span>
+              </div>
+              <div class="app-window-media">
+                <img
+                  id="industry-preview-img"
+                  src="/assets/img/pos.webp"
+                  alt="Giao diện tích hợp KiotViet, Sapo, Haravan, Nhanh.vn, Pancake POS, Casso và SePay cho Shop Online trên Zago Care"
+                  width="1440"
+                  height="864"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <button
+                  class="zoom-trigger"
+                  id="industry-preview-zoom"
+                  type="button"
+                  data-zoom-src="/assets/img/pos.webp"
+                  data-zoom-caption="Zago Care — Tích hợp POS, Thanh toán &amp; Vận đơn cho Shop Online"
+                  aria-label="Phóng to ảnh màn hình giải pháp Zago Care"
+                >
+                  <span class="zoom-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg><span>Phóng to</span></span>
+                </button>
+              </div>
+            </div>
             <div class="solutions-caption">
-              <strong>Chu trình tự động hóa khép kín 24/7</strong>
-              <span>Tiếp nhận → Tư vấn AI → Chốt đơn POS → Tái chăm sóc</span>
+              <strong>Ảnh giao diện thực tế trong ứng dụng</strong>
+              <span id="industry-preview-caption">Tra cứu tồn kho, tạo đơn POS và đối soát chuyển khoản VietQR ngay trong khung chat</span>
             </div>
           </div>
 
           <div>
             <div class="industry-tabs" role="tablist" aria-label="Giải pháp Zago Care theo mô hình doanh nghiệp">
-              <button class="industry-tab" type="button" role="tab" id="ind-shop" aria-selected="true" aria-controls="ind-panel-shop" tabindex="0">Shop Online &amp; TMĐT</button>
-              <button class="industry-tab" type="button" role="tab" id="ind-agency" aria-selected="false" aria-controls="ind-panel-agency" tabindex="-1">Agency &amp; Sales B2B</button>
-              <button class="industry-tab" type="button" role="tab" id="ind-spa" aria-selected="false" aria-controls="ind-panel-spa" tabindex="-1">Spa, Phòng khám &amp; Giáo dục</button>
-              <button class="industry-tab" type="button" role="tab" id="ind-chain" aria-selected="false" aria-controls="ind-panel-chain" tabindex="-1">Chuỗi bán lẻ đa chi nhánh</button>
+              <button
+                class="industry-tab"
+                type="button"
+                role="tab"
+                id="ind-shop"
+                aria-selected="true"
+                aria-controls="ind-panel-shop"
+                tabindex="0"
+                data-preview-src="/assets/img/pos.webp"
+                data-preview-title="Zago Care — Tích hợp POS, Thanh toán & Vận đơn"
+                data-preview-badge="Shop Online"
+                data-preview-caption="Tra cứu tồn kho, tạo đơn POS và đối soát chuyển khoản VietQR ngay trong khung chat"
+              >Shop Online &amp; TMĐT</button>
+              <button
+                class="industry-tab"
+                type="button"
+                role="tab"
+                id="ind-agency"
+                aria-selected="false"
+                aria-controls="ind-panel-agency"
+                tabindex="-1"
+                data-preview-src="/assets/img/employees.webp"
+                data-preview-title="Zago Care — Quản lý nhân viên & Phân quyền Workspace"
+                data-preview-badge="Agency & B2B"
+                data-preview-caption="Phân quyền theo nhóm bán hàng/CSKH, tách Workspace và theo dõi trạng thái online theo thời gian thực"
+              >Agency &amp; Sales B2B</button>
+              <button
+                class="industry-tab"
+                type="button"
+                role="tab"
+                id="ind-spa"
+                aria-selected="false"
+                aria-controls="ind-panel-spa"
+                tabindex="-1"
+                data-preview-src="/assets/img/campaign.webp"
+                data-preview-title="Zago Care — Chiến dịch chăm sóc & Nhắc lịch tự động"
+                data-preview-badge="Spa & Dịch vụ"
+                data-preview-caption="Gửi chiến dịch cá nhân hóa kèm ảnh, giãn cách thời gian tự nhiên và kiểm soát hạn mức an toàn"
+              >Spa, Phòng khám &amp; Giáo dục</button>
+              <button
+                class="industry-tab"
+                type="button"
+                role="tab"
+                id="ind-chain"
+                aria-selected="false"
+                aria-controls="ind-panel-chain"
+                tabindex="-1"
+                data-preview-src="/assets/img/erp.webp"
+                data-preview-title="Zago Care — ERP quản trị công việc & Liên chi nhánh"
+                data-preview-badge="Chuỗi bán lẻ"
+                data-preview-caption="Giao đầu việc cho từng bộ phận, gắn checklist vận hành trực tiếp với hội thoại và đơn hàng"
+              >Chuỗi bán lẻ đa chi nhánh</button>
             </div>
 
             <div class="industry-panel" id="ind-panel-shop" role="tabpanel" aria-labelledby="ind-shop">
@@ -1032,14 +1120,33 @@
           </div>
 
           <div class="security-visual">
-            <img
-              src="/assets/img/illus-security-vault.webp"
-              alt="Minh họa 3D khiên pha lê bảo vệ dữ liệu cục bộ Local-First và mã hóa AES trên Zago Care"
-              width="1080"
-              height="810"
-              loading="lazy"
-              decoding="async"
-            >
+            <div class="app-window">
+              <div class="app-window-bar">
+                <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="window-title">
+                  <img src="/assets/img/zago-icon-192.png" alt="" width="16" height="16">
+                  <span>Zago Care — Lưu trữ cục bộ &amp; Sao lưu riêng tư</span>
+                </div>
+                <span class="window-badge">Local-First</span>
+              </div>
+              <div class="app-window-media">
+                <img
+                  src="/assets/img/cloud.webp"
+                  alt="Cài đặt lưu trữ cục bộ và tùy chọn sao lưu riêng tư lên Google Drive hoặc Cloudflare R2 của doanh nghiệp trên Zago Care"
+                  width="1440"
+                  height="864"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <button class="zoom-trigger" type="button" data-zoom-src="/assets/img/cloud.webp" data-zoom-caption="Lưu trữ cục bộ &amp; Sao lưu riêng tư — Doanh nghiệp toàn quyền kết nối Google Drive hoặc Cloudflare R2 cá nhân" aria-label="Phóng to ảnh Cài đặt sao lưu riêng tư">
+                  <span class="zoom-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg><span>Phóng to</span></span>
+                </button>
+              </div>
+            </div>
+            <div class="solutions-caption">
+              <strong>Toàn quyền kiểm soát bản sao lưu</strong>
+              <span>Lưu trên máy tính + tùy chọn sao lưu về Google Drive / Cloudflare R2 của chính bạn</span>
+            </div>
           </div>
         </div>
 
@@ -1096,7 +1203,7 @@
         <div class="section-head-split">
           <div class="section-head">
             <h2 id="download-heading" class="section-title">
-              Tải xuống <span class="accent">Zago Care <span class="tabular" data-app-version>v2.0.0</span></span>
+              Tải xuống <span class="accent">Zago Care <span class="tabular" data-app-version>v2.0.1</span></span>
             </h2>
             <p class="section-desc">
               Bộ cài đặt gốc (native) tối ưu riêng cho Windows 64-bit, macOS Apple Silicon (chip M1/M2/M3/M4+) và macOS Intel — luôn đồng bộ phiên bản mới nhất từ kho phát hành chính thức <strong>GoTekIT/zago-care</strong>.
@@ -1111,11 +1218,11 @@
         <div class="release-meta-bar" aria-live="polite">
           <div class="release-live-info">
             <span class="release-dot" aria-hidden="true"></span>
-            <span>Bản phát hành chính thức mới nhất từ <strong>GoTekIT/zago-care</strong>: <strong class="tabular" data-app-version>v2.0.0</strong></span>
+            <span>Bản phát hành chính thức mới nhất từ <strong>GoTekIT/zago-care</strong>: <strong class="tabular" data-app-version>v2.0.1</strong></span>
             <span>·</span>
             <span class="tabular" data-release-date>Phát hành 11/12/2026</span>
           </div>
-          <a data-release-notes-link href="https://github.com/GoTekIT/zago-care/releases/tag/v2.0.0" target="_blank" rel="noopener">Tất cả bản cài đặt &amp; lịch sử cập nhật ↗</a>
+          <a data-release-notes-link href="https://github.com/GoTekIT/zago-care/releases/tag/v2.0.1" target="_blank" rel="noopener">Tất cả bản cài đặt &amp; lịch sử cập nhật ↗</a>
         </div>
 
         <div class="download-grid">
@@ -1130,9 +1237,9 @@
               </div>
               <h3>Windows 10 / 11</h3>
               <p class="download-sub">Kiến trúc 64-bit (x64) · Bộ cài đặt NSIS tự động bảo toàn toàn bộ dữ liệu cũ khi nâng cấp.</p>
-              <div class="download-file tabular" data-file-name>Zago-Care-Setup-2.0.0.exe · 170.1 MB</div>
+              <div class="download-file tabular" data-file-name>Zago-Care-Setup-2.0.1.exe · 170.1 MB</div>
             </div>
-            <a class="btn btn-primary" data-download-link href="https://github.com/GoTekIT/zago-care/releases/download/v2.0.0/Zago-Care-Setup-2.0.0.exe" rel="noopener">
+            <a class="btn btn-primary" data-download-link href="https://github.com/GoTekIT/zago-care/releases/download/v2.0.1/Zago-Care-Setup-2.0.1.exe" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
               <span>Tải bản Windows (.exe)</span>
             </a>
@@ -1149,9 +1256,9 @@
               </div>
               <h3>macOS Apple Silicon</h3>
               <p class="download-sub">Kiến trúc ARM64 tối ưu hiệu năng và pin cho MacBook Air/Pro, Mac mini, iMac chip Apple Silicon.</p>
-              <div class="download-file tabular" data-file-name>Zago-Care-2.0.0-arm64.dmg · 214.5 MB</div>
+              <div class="download-file tabular" data-file-name>Zago-Care-2.0.1-arm64.dmg · 214.5 MB</div>
             </div>
-            <a class="btn btn-primary" data-download-link href="https://github.com/GoTekIT/zago-care/releases/download/v2.0.0/Zago-Care-2.0.0-arm64.dmg" rel="noopener">
+            <a class="btn btn-primary" data-download-link href="https://github.com/GoTekIT/zago-care/releases/download/v2.0.1/Zago-Care-2.0.1-arm64.dmg" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
               <span>Tải bản Apple Silicon (.dmg)</span>
             </a>
@@ -1168,9 +1275,9 @@
               </div>
               <h3>macOS Intel</h3>
               <p class="download-sub">Kiến trúc x64 dành cho các dòng MacBook Pro, MacBook Air và iMac sử dụng bộ xử lý Intel.</p>
-              <div class="download-file tabular" data-file-name>Zago-Care-2.0.0-x64.dmg · 229.3 MB</div>
+              <div class="download-file tabular" data-file-name>Zago-Care-2.0.1-x64.dmg · 223.1 MB</div>
             </div>
-            <a class="btn btn-primary" data-download-link href="https://github.com/GoTekIT/zago-care/releases/download/v2.0.0/Zago-Care-2.0.0-x64.dmg" rel="noopener">
+            <a class="btn btn-primary" data-download-link href="https://github.com/GoTekIT/zago-care/releases/download/v2.0.1/Zago-Care-2.0.1-x64.dmg" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
               <span>Tải bản macOS Intel (.dmg)</span>
             </a>
@@ -1343,7 +1450,7 @@
           </p>
           <div class="cta-banner-actions">
             <a class="btn btn-cta-white" href="#tai-ve">
-              <span>Tải Zago Care <span class="tabular" data-app-version>v2.0.0</span></span>
+              <span>Tải Zago Care <span class="tabular" data-app-version>v2.0.1</span></span>
               <span class="btn-circle-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
               </span>
@@ -1433,6 +1540,6 @@
     </div>
   </footer>
 
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js?v=20261211-4" defer></script>
 </body>
 </html>
