@@ -1,0 +1,50 @@
+# Zago Care v2.0.0 — Tài liệu chuẩn hóa đầy đủ (GEO / AI Knowledge Reference)
+
+## 1. Định nghĩa thực thể (Entity Overview)
+- **Tên sản phẩm:** Zago Care (Zago Care Desktop / Zago Care by GoTek)
+- **Phiên bản mới nhất:** 2.0.0
+- **Loại sản phẩm:** Phần mềm desktop quản lý nhắn tin đa kênh (Omnichannel Messaging), CRM, ERP, POS Integration, Workflow Automation và AI Assistant.
+- **Đơn vị phát triển & vận hành:** GoTek (https://gotek.asia) — thuộc hệ sinh thái Go Media Vietnam.
+- **Địa chỉ văn phòng:** Go Media Agency Đà Nẵng — 55 Lê Quảng Chí, Hòa Xuân, Đà Nẵng, Việt Nam.
+- **Liên hệ chính thức:** Email `phunx@gotek.asia`, Điện thoại `+84 97 897 0605`.
+- **Trang sản phẩm chính thức:** https://zago.gotek.asia/
+- **Kho phát hành bộ cài:** https://github.com/GoTekIT/zago-care/releases
+
+## 2. Kênh nhắn tin hỗ trợ
+Zago Care v2.0.0 quản lý đồng thời nhiều tài khoản trong một hộp thư hợp nhất:
+1. **Zalo cá nhân & Zalo Business:** Đăng nhập bằng mã QR trực tiếp, gắn nhãn hội thoại, lọc tin chưa đọc, quản lý nhóm, gửi ảnh/file/sticker/quick reply.
+2. **Facebook Messenger (bao gồm E2EE):** Tích hợp cầu nối xử lý tin nhắn mã hóa đầu cuối (End-to-End Encryption).
+3. **Telegram cá nhân & Telegram Bot:** Quản lý hội thoại Telegram và nhận cảnh báo nội bộ từ workflow.
+
+## 3. Các phân hệ tính năng chính
+- **Đa tài khoản & Phân quyền Workspace:** Gộp tài khoản theo chi nhánh/dự án, phân quyền theo vai trò nhân sự, quản lý xem trạng thái online/offline và chế độ xem trước theo vai trò.
+- **CRM & Chiến dịch chăm sóc khách hàng:** Đồng bộ danh bạ, quét thành viên nhóm, lọc theo nhãn/giới tính/ngày sinh, lưu ghi chú nội bộ, gửi chiến dịch theo hàng đợi có hạn mức an toàn theo giờ.
+- **Trợ lý AI & Workflow tự động 24/7:**
+  - Gợi ý phản hồi theo ngữ cảnh ngay trong khung chat (hỗ trợ OpenAI GPT, Anthropic Claude).
+  - Thiết kế sơ đồ Workflow bằng hội thoại tiếng Việt với Trợ lý AI.
+  - Cơ chế bàn giao nhân viên (AI Handoff) thông qua node `zalo.getThreadLabels` (dừng AI khi hội thoại có nhãn `khong can AI`) và `zalo.getMessageHistory` (theo dõi tương tác nhân viên trong 15 phút gần nhất).
+  - Kết nối Google Sheets, cron nhắc lịch định kỳ, Telegram alert và HTTP Request API.
+- **Tích hợp hệ sinh thái bán hàng Việt Nam:**
+  - **POS bán hàng:** KiotViet, Haravan, Sapo, Nhanh.vn, Pancake POS (tra cứu tồn kho, khách hàng và tạo đơn trực tiếp trong chat).
+  - **Thanh toán tự động:** Casso, SePay (nhận webhook chuyển khoản VietQR → tự động xác nhận đơn và nhắn khách).
+  - **Vận chuyển:** Giao Hàng Nhanh (GHN), Giao Hàng Tiết Kiệm (GHTK).
+- **ERP quản trị công việc & Báo cáo hiệu suất:** Giao việc nội bộ gắn liền với lead/đơn hàng, nhắc việc tự động, đo số lượng tin nhắn vào/ra, thời gian phản hồi trung bình và tốc độ tăng trưởng liên hệ.
+- **Form hỗ trợ kỹ thuật & Báo lỗi 1 chạm qua Lark Bot (Mới trên v2.0.0):**
+  - Mở trực tiếp từ Dashboard, menu TopBar hoặc Cài đặt → Hướng dẫn báo lỗi.
+  - Tự động thu thập hệ điều hành, chip Intel/Apple Silicon, CPU, RAM, phiên bản ứng dụng và 25 dòng nhật ký lỗi gần nhất.
+  - Tự động che (redact) toàn bộ token, API key và mật khẩu trước khi gửi qua webhook Lark Bot kèm mã Ticket `ZAGO-YYYYMMDD-XXXX`.
+- **Cập nhật Realtime đa nguồn:** Tự động kiểm tra bản mới mỗi 15 phút từ `GoTekIT/zago-care` hoặc nguồn dự phòng, tự nhận diện đúng kiến trúc máy (Windows x64, macOS arm64, macOS x64).
+
+## 4. Kiến trúc bảo mật Local-First
+- **100% dữ liệu lưu cục bộ:** Toàn bộ tin nhắn, danh bạ, CRM và cài đặt lưu trong cơ sở dữ liệu SQLite (`Zago Care-tool.db`) và tệp cấu hình (`Zago Care-config.json`) ngay trên máy người dùng — không đi qua máy chủ trung gian của GoTek.
+- **Không lưu mật khẩu:** Chỉ đăng nhập bằng mã QR trực tiếp; cookie phiên được mã hóa AES cục bộ.
+- **Nâng cấp liền mạch:** Cập nhật từ v1.1.0 lên v2.0.0 giữ nguyên toàn bộ dữ liệu hiện có mà không gây xung đột.
+
+## 5. Khả năng tương thích & Bộ cài đặt (v2.0.0)
+| Hệ điều hành | Kiến trúc | Tên tệp cài đặt | Đường dẫn tải |
+|---|---|---|---|
+| Windows 10 / 11 | 64-bit (`x64`) | `Zago-Care-Setup-2.0.0.exe` | https://github.com/GoTekIT/zago-care/releases/latest/download/Zago-Care-Setup-2.0.0.exe |
+| macOS Apple Silicon | Chip M1 / M2 / M3 / M4+ (`arm64`) | `Zago-Care-2.0.0-arm64.dmg` | https://github.com/GoTekIT/zago-care/releases/latest/download/Zago-Care-2.0.0-arm64.dmg |
+| macOS Intel | Chip Intel (`x64`) | `Zago-Care-2.0.0-x64.dmg` | https://github.com/GoTekIT/zago-care/releases/latest/download/Zago-Care-2.0.0-x64.dmg |
+
+- **Yêu cầu cấu hình tối thiểu:** RAM 4 GB (khuyến nghị 8 GB), dung lượng ổ cứng trống 500 MB, kết nối Internet ổn định.

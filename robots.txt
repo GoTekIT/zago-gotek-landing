@@ -1,0 +1,57 @@
+# Robots.txt — Zago Care by GoTek (https://zago.gotek.asia)
+# Optimized for Search Engines (SEO) and AI / Generative Search Engines (GEO)
+
+User-agent: *
+Allow: /
+
+# Major Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Generative AI & Answer Engines (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Social Previews
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: Zalo
+Allow: /
+
+Sitemap: https://zago.gotek.asia/sitemap.xml
+# LLMs.txt (GEO Standard): https://zago.gotek.asia/llms.txt
+# LLMs-Full.txt: https://zago.gotek.asia/llms-full.txt

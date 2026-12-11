@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://zago.gotek.asia/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://zago.gotek.asia/assets/img/og-zago-gotek.jpg</image:loc>
+      <image:title>Zago Care v2.0.0 by GoTek — Quản lý đa kênh Zalo, Messenger &amp; Telegram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://zago.gotek.asia/assets/img/dashboard.webp</image:loc>
+      <image:title>Dashboard quản lý đa tài khoản Zalo, Facebook Messenger và Telegram trên Zago Care</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://zago.gotek.asia/assets/img/chat.webp</image:loc>
+      <image:title>Hộp thư đa kênh Zago Care tích hợp gợi ý trả lời AI và nhãn khách hàng</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://zago.gotek.asia/assets/img/crm.webp</image:loc>
+      <image:title>CRM quản trị liên hệ, nhãn và chiến dịch chăm sóc khách hàng trên Zago Care</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://zago.gotek.asia/assets/img/workflow-ai.webp</image:loc>
+      <image:title>Trợ lý AI thiết kế Workflow tự động 24/7 trên Zago Care</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://zago.gotek.asia/assets/img/pos.webp</image:loc>
+      <image:title>Tích hợp KiotViet, Haravan, Sapo, Nhanh.vn, Pancake POS, Casso và SePay trên Zago Care</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zago.gotek.asia/dieu-khoan</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://zago.gotek.asia/llms.txt</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
